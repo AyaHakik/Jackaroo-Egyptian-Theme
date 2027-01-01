@@ -1,0 +1,162 @@
+/* Ancient Egyptian Jackaroo Theme — Hand-Brushed Papyrus & Bookman Typography + Gold/Turquoise/Lapis Palette */
+
+.root {
+    -fx-font-family: "Bookman Old Style", "Palatino Linotype", "Georgia", serif;
+}
+
+.egypt-panel {
+    -fx-background-color: linear-gradient(to bottom, rgba(22, 34, 48, 0.90), rgba(14, 24, 36, 0.95));
+    -fx-border-color: linear-gradient(to bottom, #F4D27A, #B8862D);
+    -fx-border-width: 2px;
+    -fx-border-radius: 12px;
+    -fx-background-radius: 12px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.55), 14, 0.25, 0, 4);
+}
+
+.egypt-title {
+    -fx-font-family: "Papyrus", "Bookman Old Style", serif;
+    -fx-text-fill: #F6D87E;
+    -fx-font-weight: bold;
+    -fx-font-size: 17px;
+}
+
+.egypt-body {
+    -fx-font-family: "Bookman Old Style", "Palatino Linotype", serif;
+    -fx-text-fill: #F3E9D2;
+    -fx-font-size: 13px;
+}
+
+.egypt-accent {
+    -fx-font-family: "Bookman Old Style", "Palatino Linotype", serif;
+    -fx-text-fill: #5CE4CC;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}
+
+.player-name {
+    -fx-font-family: "Papyrus", "Bookman Old Style", serif;
+    -fx-text-fill: #F9E3A6;
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-background-color: rgba(16, 28, 42, 0.88);
+    -fx-border-color: #D4A13E;
+    -fx-border-width: 1.4px;
+    -fx-border-radius: 9px;
+    -fx-background-radius: 9px;
+    -fx-padding: 1px 11px;
+}
+
+.next-badge {
+    -fx-font-family: "Papyrus", "Bookman Old Style", serif;
+    -fx-text-fill: #0B2520;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-background-color: linear-gradient(to bottom, #7AF2DA, #2FA994);
+    -fx-background-radius: 8px;
+    -fx-padding: 1px 10px;
+    -fx-effect: dropshadow(gaussian, rgba(56, 212, 188, 0.65), 10, 0.35, 0, 0);
+}
+
+.active-badge {
+    -fx-font-family: "Papyrus", "Bookman Old Style", serif;
+    -fx-text-fill: #1C1205;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-background-color: linear-gradient(to bottom, #FFE48F, #D4962A);
+    -fx-background-radius: 8px;
+    -fx-padding: 1px 10px;
+    -fx-effect: dropshadow(gaussian, rgba(244, 196, 48, 0.8), 12, 0.4, 0, 0);
+}
+
+.egypt-btn {
+    -fx-font-family: "Papyrus", "Bookman Old Style", serif;
+    -fx-background-color: linear-gradient(to bottom, #E8BD5B, #A9721D);
+    -fx-text-fill: #1B1206;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-padding: 6px 16px;
+    -fx-background-radius: 10px;
+    -fx-border-color: #FDE7A6;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 10px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.45), 8, 0.2, 0, 2);
+}
+
+.egypt-btn:hover {
+    -fx-background-color: linear-gradient(to bottom, #F8D67D, #C18824);
+    -fx-effect: dropshadow(gaussian, rgba(244, 196, 48, 0.72), 14, 0.35, 0, 0);
+}
+
+.egypt-btn-discard {
+    -fx-font-family: "Papyrus", "Bookman Old Style", serif;
+    -fx-background-color: linear-gradient(to bottom, #9E2A22, #661712);
+    -fx-text-fill: #FCE6B0;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-padding: 5px 14px;
+    -fx-background-radius: 9px;
+    -fx-border-color: #E2A944;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 9px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(168, 42, 30, 0.45), 8, 0.2, 0, 2);
+}
+
+.egypt-btn-discard:hover {
+    -fx-background-color: linear-gradient(to bottom, #BD352B, #801E17);
+    -fx-border-color: #FFE49E;
+    -fx-effect: dropshadow(gaussian, rgba(235, 118, 72, 0.65), 12, 0.35, 0, 0);
+}
+
+.egypt-btn-secondary {
+    -fx-font-family: "Papyrus", "Bookman Old Style", serif;
+    -fx-background-color: linear-gradient(to bottom, rgba(24, 48, 62, 0.92), rgba(14, 28, 38, 0.95));
+    -fx-text-fill: #F5DC96;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-padding: 5px 12px;
+    -fx-background-radius: 9px;
+    -fx-border-color: #C89B3C;
+    -fx-border-width: 1.3px;
+    -fx-border-radius: 9px;
+    -fx-cursor: hand;
+}
+
+.egypt-btn-secondary:hover {
+    -fx-background-color: linear-gradient(to bottom, rgba(36, 76, 92, 0.95), rgba(20, 44, 56, 0.98));
+    -fx-border-color: #FBE49E;
+}
+
+.start-button {
+    -fx-font-family: "Papyrus", "Bookman Old Style", serif;
+    -fx-background-color: linear-gradient(to bottom, #ECC35F, #B37E22);
+    -fx-text-fill: #1C1206;
+    -fx-font-size: 21px;
+    -fx-font-weight: bold;
+    -fx-padding: 9px 40px;
+    -fx-background-radius: 26px;
+    -fx-border-color: #FFF0BE;
+    -fx-border-width: 2px;
+    -fx-border-radius: 26px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.6), 14, 0.3, 0, 4);
+}
+
+.start-button:hover {
+    -fx-background-color: linear-gradient(to bottom, #F9DA80, #C99028);
+    -fx-effect: dropshadow(gaussian, rgba(249, 218, 128, 0.8), 18, 0.45, 0, 0);
+}
+
+.deck-count-badge {
+    -fx-font-family: "Papyrus", "Bookman Old Style", serif;
+    -fx-background-color: rgba(14, 24, 36, 0.9);
+    -fx-text-fill: #F6D87E;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-padding: 2px 11px;
+    -fx-background-radius: 10px;
+    -fx-border-color: #C89B3C;
+    -fx-border-width: 1.2px;
+    -fx-border-radius: 10px;
+}
